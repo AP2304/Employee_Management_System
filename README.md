@@ -25,4 +25,4 @@ The EMS project ensures accurate and efficient employee record management while 
 
 - **Name**: Atharv Punekar
 - **Email**: atharvpunekar23@gmail.com
-- **GitHub**: [AP2304](https://github.com/AP2304)
+- **GitHub**: [Employee_Management_System/](https://ap2304.github.io/Employee_Management_System/)
